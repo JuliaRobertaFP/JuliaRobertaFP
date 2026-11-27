@@ -30,7 +30,7 @@ Busco oportunidades como **Analista de Dados Júnior**, **Analista de BI Júnior
 
 **Também trabalho com:** ETL · Análise exploratória · KPIs · Análise de negócio · Qualidade e validação de dados · Storytelling com dados
 
-**Ferramentas de IA:** Claude · ChatGPT
+**Ferramentas de IA:** Claude · ChatGPT · Lovable
 
 ### Experiência
 
