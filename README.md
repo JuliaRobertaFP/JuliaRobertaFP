@@ -26,6 +26,7 @@ Busco oportunidades como **Analista de Dados Júnior**, **Analista de BI Júnior
 | BigQuery | Experiência em projetos |
 | Modelagem de dados | Conhecimento prático |
 | DAX | Em desenvolvimento |
+| Python (Pandas) | Em desenvolvimento |
 
 **Também trabalho com:** ETL · Análise exploratória · KPIs · Análise de negócio · Qualidade e validação de dados · Storytelling com dados
 
@@ -39,7 +40,7 @@ Competências transferíveis para Dados: análise de processos operacionais, ide
 
 ---
 
-### Projeto em destaque
+### Projetos em destaque
 
 #### [Análise de Performance Comercial e Comportamento do Cliente | Olist](https://github.com/JuliaRobertaFP/olist-analise-ecommerce)
 
@@ -52,6 +53,12 @@ Análise exploratória de cerca de 100 mil pedidos do e-commerce da Olist (2016�
 - Oportunidade principal identificada: retenção e fidelização de clientes
 
 `Power BI` `Power Query` `DAX` `Análise exploratória` `KPIs`
+
+#### [Curry Company | Dashboard de Crescimento de Delivery](https://github.com/JuliaRobertaFP/curry_company)
+
+Projeto guiado (Comunidade DS): dashboard em Python e Streamlit para um marketplace de delivery, com visões de empresa, entregadores e restaurantes. [Ver dashboard online](https://currycompany-home-ftc.streamlit.app/)
+
+`Python` `Pandas` `Plotly` `Streamlit`
 
 ---
 
