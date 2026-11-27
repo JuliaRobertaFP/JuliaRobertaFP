@@ -1,7 +1,59 @@
+## Júlia Roberta
 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" 
-/>
+**Dados & Business Intelligence**
 
-<br/>
-<br/>
+Sou formada em Ciência de Dados e estou cursando pós-graduação em Business Intelligence. Trabalhei por cerca de 4 anos em atendimento e operações na GOL Linhas Aéreas. Lá desenvolvi investigação e resolução de problemas, interpretação de regras de negócio e validação de informações, e hoje aplico essa base à análise de dados para gerar informações úteis à tomada de decisão.
 
+Busco oportunidades como **Analista de Dados Júnior**, **Analista de BI Júnior**, **Analista de Inteligência Operacional** ou **estágio em BI/Análise de Dados**, em formato remoto ou híbrido em São Paulo, ou presencial em Guarulhos.
+
+---
+
+### Formação
+
+| Curso | Instituição | Status |
+|---|---|---|
+| Pós-graduação em Business Intelligence | UNINTER | Em andamento |
+| Ciência de Dados | UNINTER | Concluído em 05/2025 |
+
+### Competências técnicas
+
+| Ferramenta | Nível |
+|---|---|
+| Power BI | Intermediário |
+| Excel | Intermediário |
+| Power Query | Tratamento e transformação de dados |
+| SQL | Conhecimento prático |
+| BigQuery | Experiência em projetos |
+| Modelagem de dados | Conhecimento prático |
+| DAX | Em desenvolvimento |
+
+**Também trabalho com:** ETL · Análise exploratória · KPIs · Análise de negócio · Qualidade e validação de dados · Storytelling com dados
+
+### Experiência
+
+**GOL Linhas Aéreas** · cerca de 4 anos  
+SAC, vendas, atendimento B2B, alteração de voos e Smiles.  
+Competências transferíveis para Dados: análise de processos operacionais, identificação de inconsistências, interpretação de regras de negócio e resolução de demandas complexas.
+
+---
+
+### Projeto em destaque
+
+#### [Análise de Performance Comercial e Comportamento do Cliente | Olist](https://github.com/JuliaRobertaFP/olist-analise-ecommerce)
+
+Análise exploratória de cerca de 100 mil pedidos do e-commerce da Olist (2016–2018), com dashboard em Power BI e recomendações de negócio.
+
+[![Dashboard Olist](https://raw.githubusercontent.com/JuliaRobertaFP/olist-analise-ecommerce/main/images/dashboard.png)](https://github.com/JuliaRobertaFP/olist-analise-ecommerce)
+
+- 93% das entregas no prazo e 77% de clientes satisfeitos
+- Taxa de recompra de apenas 3,12%, e 70% das recompras feitas com outro seller
+- Oportunidade principal identificada: retenção e fidelização de clientes
+
+`Power BI` `Power Query` `DAX` `Análise exploratória` `KPIs`
+
+---
+
+### Contato
+
+📧 juuliapaulini@gmail.com  
+💼 [linkedin.com/in/júlia-roberta](https://www.linkedin.com/in/j%C3%BAlia-roberta-618a43257)
