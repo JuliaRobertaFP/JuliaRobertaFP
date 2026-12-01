@@ -54,6 +54,18 @@ Análise exploratória de cerca de 100 mil pedidos do e-commerce da Olist (2016�
 
 `Power BI` `Power Query` `DAX` `Análise exploratória` `KPIs`
 
+#### [Companhias Aéreas: Preço e Qualidade do Serviço | ANAC](https://github.com/JuliaRobertaFP/projeto-anac-reclamacoes-tarifas)
+
+Análise de tarifas, passageiros e reclamações das quatro principais companhias aéreas brasileiras (2019–2025), com dashboard em Power BI para responder se as mais caras oferecem um serviço melhor. [Ver dashboard online](https://app.powerbi.com/view?r=eyJrIjoiYWVjNTc3NGQtOWY3OC00YzAwLWIzMDEtZGE0NWIxMGE2ZDA4IiwidCI6IjZmMmVlYTM5LWY3ZjgtNDJlZi04Y2RmLWU0NWYyZDlhOWMzZCJ9)
+
+[![Dashboard Companhias Aéreas](https://raw.githubusercontent.com/JuliaRobertaFP/projeto-anac-reclamacoes-tarifas/main/imagens/visao-geral.png)](https://github.com/JuliaRobertaFP/projeto-anac-reclamacoes-tarifas)
+
+- Resposta: em parte. A Azul, a mais cara, tem o melhor atendimento (81,7% das reclamações resolvidas)
+- A Voepass cobra quase o mesmo que a Gol, mas tem o pior atendimento (21% resolvidas)
+- 84 arquivos de tarifas em 5 formatos diferentes, padronizados com uma função no Power Query
+
+`Power BI` `Power Query` `DAX` `ETL` `Dados públicos`
+
 #### [Curry Company | Dashboard de Crescimento de Delivery](https://github.com/JuliaRobertaFP/curry_company)
 
 Projeto guiado (Comunidade DS): dashboard em Python e Streamlit para um marketplace de delivery, com visões de empresa, entregadores e restaurantes. [Ver dashboard online](https://currycompany-home-ftc.streamlit.app/)
