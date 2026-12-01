@@ -44,7 +44,7 @@ Competências transferíveis para Dados: análise de processos operacionais, ide
 
 #### [Análise de Performance Comercial e Comportamento do Cliente | Olist](https://github.com/JuliaRobertaFP/olist-analise-ecommerce)
 
-Análise exploratória de cerca de 100 mil pedidos do e-commerce da Olist (2016–2018), com dashboard em Power BI e recomendações de negócio.
+Análise exploratória de cerca de 100 mil pedidos do e-commerce da Olist (2016–2018), com dashboard em Power BI e recomendações de negócio. [Ver dashboard online](https://app.powerbi.com/view?r=eyJrIjoiM2JiYjJkZDItYzNjMS00YTY1LTkwMDctNjMzNjQ2ZTI5OTA5IiwidCI6IjZmMmVlYTM5LWY3ZjgtNDJlZi04Y2RmLWU0NWYyZDlhOWMzZCJ9)
 
 [![Dashboard Olist](https://raw.githubusercontent.com/JuliaRobertaFP/olist-analise-ecommerce/main/images/dashboard.png)](https://github.com/JuliaRobertaFP/olist-analise-ecommerce)
 
