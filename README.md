@@ -77,6 +77,7 @@ Dashboard interativo de preços ao consumidor e volume vendido a postos no Brasi
 
 - Diesel com a maior alta entre semestres comparáveis no primeiro semestre de 2026: 12,7%
 - Participação do etanol no volume vendido a postos subiu de 22,9% para cerca de 30–33%
+- [Relatório analítico](https://github.com/JuliaRobertaFP/dashboard-combustiveis-anp/blob/main/docs/panorama_mercado_combustiveis.pdf) do mercado: o que mudou nos preços e nas vendas de combustíveis em cinco anos
 - [Relatório executivo](https://github.com/JuliaRobertaFP/dashboard-combustiveis-anp/blob/main/docs/relatorio_executivo_transhorizonte_v7.md) com a estratégia de abastecimento de uma transportadora fictícia: onde comprar diesel em cada rota e quanto economizar
 
 `SQL` `DuckDB` `ETL` `IA` `Dados públicos`
