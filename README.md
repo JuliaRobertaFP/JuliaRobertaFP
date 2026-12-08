@@ -27,6 +27,7 @@ Busco oportunidades como **Analista de Dados Júnior**, **Analista de BI Júnior
 | Modelagem de dados | Conhecimento prático |
 | DAX | Em desenvolvimento |
 | Python (Pandas) | Em desenvolvimento |
+| IA aplicada a dados | Experiência em projetos |
 
 **Também trabalho com:** ETL · Análise exploratória · KPIs · Análise de negócio · Qualidade e validação de dados · Storytelling com dados
 
@@ -67,6 +68,8 @@ Análise de tarifas, passageiros e reclamações das quatro principais companhia
 `Power BI` `Power Query` `DAX` `ETL` `Dados públicos`
 
 #### [Mercado Brasileiro de Combustíveis: Preços e Volume | ANP](https://github.com/JuliaRobertaFP/dashboard-combustiveis-anp)
+
+**Projeto feito 100% com IA, usando o Claude:** do tratamento dos dados ao dashboard e ao relatório executivo.
 
 Dashboard interativo de preços ao consumidor e volume vendido a postos no Brasil (2021–2026), com dados públicos da ANP e um assistente de IA que responde sobre os dados. [Ver dashboard online](https://claude.ai/artifact/WTsowxNnCzrYB7G72UA3o6)
 
