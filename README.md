@@ -66,6 +66,18 @@ Análise de tarifas, passageiros e reclamações das quatro principais companhia
 
 `Power BI` `Power Query` `DAX` `ETL` `Dados públicos`
 
+#### [Mercado Brasileiro de Combustíveis: Preços e Volume | ANP](https://github.com/JuliaRobertaFP/dashboard-combustiveis-anp)
+
+Dashboard interativo de preços ao consumidor e volume vendido a postos no Brasil (2021–2026), com dados públicos da ANP e um assistente de IA que responde sobre os dados. [Ver dashboard online](https://claude.ai/artifact/WTsowxNnCzrYB7G72UA3o6)
+
+[![Dashboard Combustíveis ANP](https://raw.githubusercontent.com/JuliaRobertaFP/dashboard-combustiveis-anp/main/docs/img/capa_dashboard_v2_assistente.png)](https://github.com/JuliaRobertaFP/dashboard-combustiveis-anp)
+
+- Diesel com a maior alta semestral do período no primeiro semestre de 2026: 12,7%
+- Participação do etanol no volume vendido a postos subiu de 22,9% para cerca de 30–33%
+- [Relatório executivo](https://github.com/JuliaRobertaFP/dashboard-combustiveis-anp/blob/main/docs/relatorio_executivo_transhorizonte_v7.md) com a estratégia de abastecimento de uma transportadora fictícia: onde comprar diesel em cada rota e quanto economizar
+
+`SQL` `DuckDB` `ETL` `Claude` `Dados públicos`
+
 #### [Curry Company | Dashboard de Crescimento de Delivery](https://github.com/JuliaRobertaFP/curry_company)
 
 Projeto guiado (Comunidade DS): dashboard em Python e Streamlit para um marketplace de delivery, com visões de empresa, entregadores e restaurantes. [Ver dashboard online](https://currycompany-home-ftc.streamlit.app/)
